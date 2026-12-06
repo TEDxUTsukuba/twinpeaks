@@ -5,7 +5,7 @@
 <script>
 export default {
   middleware({ redirect, app }) {
-    return redirect(app.localePath("/partners/conference"));
+    return redirect(app.localePath("/partners/salon"));
   }
 };
 </script>
