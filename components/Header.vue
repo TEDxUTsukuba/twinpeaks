@@ -57,15 +57,6 @@
         class="is-hoverable"
       >
         <b-navbar-item tag="div">
-          <h2>Conference</h2>
-        </b-navbar-item>
-        <b-navbar-item
-          tag="router-link"
-          :to="{ path: localePath('/partners/conference') }"
-        >
-          2025 始発
-        </b-navbar-item>
-        <b-navbar-item tag="div">
           <h2>Salon</h2>
         </b-navbar-item>
         <b-navbar-item
