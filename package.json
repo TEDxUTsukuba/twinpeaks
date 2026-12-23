@@ -28,7 +28,7 @@
     "graphql": "^15.5.0",
     "graphql-request": "^3.4.0",
     "graphql-tag": "^2.12.4",
-    "nuxt": "^2.15.0",
+    "nuxt": "^2.18.1",
     "nuxt-buefy": "^0.4.8",
     "nuxt-canonical": "^1.0.6",
     "nuxt-svg-loader": "^1.2.0",
